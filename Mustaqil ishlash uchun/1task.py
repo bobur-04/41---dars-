@@ -1,6 +1,6 @@
 import sys
 from PyQt5.QtWidgets import QApplication, QWidget, QLabel, QLineEdit, QPushButton
-
+print("hello bobur")
 app = QApplication(sys.argv)
 
 oyna = QWidget()
